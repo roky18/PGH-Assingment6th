@@ -43,7 +43,7 @@ const showPlant = (plants) => {
   plants.forEach((plant) => {
     plantsContainer.innerHTML += `
    <section id="card" class="">
-            <div class="card bg-base-100  shadow-sm p-2">
+            <div class="card bg-base-100 h-[400px]  shadow-sm p-2">
               <figure>
                 <img class="img-fluid"
                   src="${plant.image}"
@@ -55,7 +55,7 @@ const showPlant = (plants) => {
                 <p class="text-xs">
                   ${plant.description}
                 </p>
-                <div class="flex justify-between items-center">
+                <div class="flex justify-between mt-auto items-center">
                   <div
                     class="bg-[#dcfce7] rounded-xl px-2 text-xs my-2 text-[#15803d] font-semibold"
                   >
@@ -64,7 +64,7 @@ const showPlant = (plants) => {
                   <div class="font-semibold"><span class="font-extrabold">৳</span>${plant.price}</div>
                 </div>
               </div>
-              <button class="bg-[#15803d] w-full rounded-4xl mt-1 text-white py-3">
+              <button class="bg-[#15803d] w-full mt-auto rounded-4xl  text-white py-3">
                 Add to Cart
               </button>
             </div>
