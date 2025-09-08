@@ -1,5 +1,6 @@
 const categoryContainer = document.getElementById("categori-container");
 const plantsContainer = document.getElementById("plant-container");
+const addCart = document.getElementById("cart");
 
 const loadCategory = () => {
   fetch("https://openapi.programming-hero.com/api/categories")
@@ -72,4 +73,13 @@ const showPlant = (plants) => {
     `;
   });
 };
+
+plantsContainer.addEventListener("click", (e) => {
+  if (e.target.innerText === "Add to Cart") {
+    console.log("tip lagse re");
+
+    console.log(e.target.parentElement.querySelectorAll.innerText);
+  }
+});
+
 loadCategory();

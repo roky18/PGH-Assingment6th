@@ -88,11 +88,117 @@
           id="plant-container"
           class="col-span-1 md:col-span-8 grid grid-cols-1 md:grid-cols-3 gap-3"
         ></div>
-        <div id="cart" class="col-span-1 md:col-span-2 bg-white rounded-xl">
+        <div
+          id="cart-container"
+          class="col-span-1 md:col-span-2 bg-white rounded-xl"
+        >
           <h1 class="font-semibold p-2">Your Cart</h1>
+          <div
+            id="cart"
+            class="m-2 bg-[#f0fdf4] p-2 rounded-lg flex justify-between items-center"
+          >
+            <aside>
+              <h1 class="font-semibold text-xs">dhdfkjds</h1>
+              <p class="text-xs text-[#889396]">
+                <span class="font-extrabold text-xs">৳</span>595×1
+              </p>
+            </aside>
+            <aside class="text-xs text-[#889396]">×</aside>
+          </div>
         </div>
       </div>
     </div>
+
+    <!-- ----about thee--- -->
+    <div class="bg-[#f0fdf4]">
+      <h1 class="text-center text-2xl font-bold p-6">About the Campaign</h1>
+      <div
+        class="w-7/12 mx-auto grid grid-cols-1 md:grid-cols-2 gap-5 items-center"
+      >
+        <aside class="w-50%">
+          <img class="w-full h-auto" src="./assets/about.png" alt="" />
+        </aside>
+        <aside class="w-50%">
+          <p>
+            Green Earth is a global tree plantation initiative dedicated to
+            fighting climate change. Since our start, we’ve planted over 500,000
+            trees worldwide. By joining our campaign, you help restore forests,
+            create habitats for wildlife, and combat global warming.
+          </p>
+          <br />
+          <ul class="mb-5">
+            <li>●Restoration of natural habitats</li>
+            <li>●Improvement of air quality</li>
+            <li>●Support for local communities</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+    <!-- ----our impact--- -->
+    <div class="bg-[#cff0dc] text-center">
+      <h1 class="text-center text-xl font-bold">Our Impact</h1>
+      <aside
+        class="w-11/12 mx-auto text-center grid grid-cols-1 md:grid-cols-3"
+      >
+        <div class="bg-white m-10 p-3 rounded-md">
+          <h1 class="text-[#15803d] font-bold">500K+</h1>
+          <p class="text-xs">Trees Planted</p>
+        </div>
+        <div class="bg-white m-10 p-3 rounded-md">
+          <h1 class="text-[#15803d] font-bold">120+</h1>
+          <p class="text-xs">Communities Involved</p>
+        </div>
+        <div class="bg-white m-10 p-3 rounded-md">
+          <h1 class="text-[#15803d] font-bold">30+</h1>
+          <p class="text-xs">Countries Reached</p>
+        </div>
+      </aside>
+    </div>
+    <!-- ----tree today--- -->
+    <div class="bg-[#166534]">
+      <h1 class="text-white text-center p-4">Plant a Tree Today</h1>
+      <div class="">
+        <form action="" class="bg-white rounded-2xl p-8">
+          <div class="mt-4">
+            <input
+              type="text"
+              placeholder="Your Name"
+              class="input bg-white mt-3 w-full"
+            />
+          </div>
+          <div>
+            <input
+              type="text"
+              placeholder="Your Email Address"
+              class="input bg-white mt-3 w-full"
+            />
+          </div>
+          <div>
+            <select class="select bg-white mt-3 w-full">
+              <option disabled selected>Number of Trees</option>
+              <option class="font-bold">DBBL Plc</option>
+              <option class="font-bold">SONALI plc</option>
+              <option class="font-bold">IBBL Plc</option>
+              <option class="font-bold">AGRANI Plc</option>
+              <option class="font-bold">CITY Plc</option>
+            </select>
+          </div>
+
+          <button
+            class="btn bg-[#facc15] rounded-4xl text-[#15803d] mt-8 w-full"
+            id="AddMny"
+          >
+            <span class="font-semibold text-lg">Donate Now</span>
+          </button>
+        </form>
+      </div>
+    </div>
+    <!-- ----footrt--- -->
+    <footer class="bg-[#14532d]">
+      <p class="text-center p-6 text-xs text-white">
+        © 2025 Green Earth. All Rights Reserved.
+      </p>
+    </footer>
 
     <script src="./js-file/script.js"></script>
   </body>
