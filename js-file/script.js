@@ -11,6 +11,27 @@ const loadTotalPlants = () => {
     });
 };
 
+const loadPlantDetails = async (id) => {
+  const url = `https://openapi.programming-hero.com/api/plant/${id}`;
+  const res = await fetch(url);
+  const details = await res.json();
+
+  showPlantDetails(details);
+};
+const showPlantDetails = (details) => {
+  const plant = details.plants;
+
+  const detailBox = document.getElementById("details-container");
+  detailBox.innerHTML = `<div>
+            <h2 class="font-bold">${plant.category}</h2>
+            <img class="img-fluid h-[300px] mx-auto w-full  p-6" src="${plant.image}" alt="" />
+            <h1><span class="font-semibold">Category:</span>${plant.name}</h1>
+            <h1><span class="font-semibold">Price:৳</span>${plant.price}</h1>
+            <h1><span class="font-semibold">Description:</span>${plant.description}</h1>
+          </div>`;
+  document.getElementById("plant_modal").showModal();
+};
+
 const showTotalPlants = (allPlants) => {
   plantsContainer.innerHTML = "";
 
@@ -25,7 +46,7 @@ const showTotalPlants = (allPlants) => {
                 />
               </figure>
               <div class="">
-                <h2 class="font-semibold">${plant.category}</h2>
+                <h2 onclick="loadPlantDetails(${plant.id})" class="font-semibold">${plant.category}</h2>
                 <p class="text-xs">
                   ${plant.description}
                 </p>
@@ -97,7 +118,7 @@ const showPlant = (plants) => {
                 />
               </figure>
               <div class="">
-                <h2 class="font-semibold">${plant.category}</h2>
+                <h2 onclick="loadPlantDetails(${plant.id})" class="font-semibold">${plant.category}</h2>
                 <p class="text-xs">
                   ${plant.description}
                 </p>

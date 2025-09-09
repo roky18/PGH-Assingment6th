@@ -140,15 +140,15 @@
       <aside
         class="w-11/12 mx-auto text-center grid grid-cols-1 md:grid-cols-3"
       >
-        <div class="bg-white m-10 p-5 rounded-md">
+        <div class="bg-white hover:bg-green-200 m-10 p-5 rounded-md">
           <h1 class="text-[#15803d] font-bold">500K+</h1>
           <p class="text-xs">Trees Planted</p>
         </div>
-        <div class="bg-white m-10 p-5 rounded-md">
+        <div class="bg-white hover:bg-green-200 m-10 p-5 rounded-md">
           <h1 class="text-[#15803d] font-bold">120+</h1>
           <p class="text-xs">Communities Involved</p>
         </div>
-        <div class="bg-white m-10 p-5 rounded-md">
+        <div class="bg-white hover:bg-green-200 m-10 p-5 rounded-md">
           <h1 class="text-[#15803d] font-bold">30+</h1>
           <p class="text-xs">Countries Reached</p>
         </div>
@@ -193,6 +193,20 @@
         © 2025 Green Earth. All Rights Reserved.
       </p>
     </footer>
+
+    <!-- modal---- -->
+
+    <dialog id="plant_modal" class="modal modal-bottom sm:modal-middle">
+      <div class="modal-box">
+        <div id="details-container"></div>
+        <div class="modal-action">
+          <form method="dialog">
+            <!-- if there is a button in form, it will close the modal -->
+            <button class="btn">Close</button>
+          </form>
+        </div>
+      </div>
+    </dialog>
 
     <script src="./js-file/script.js"></script>
   </body>
