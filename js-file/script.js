@@ -37,7 +37,7 @@ const showTotalPlants = (allPlants) => {
 
   allPlants.forEach((plant) => {
     const plantsDiv = document.createElement("div");
-    plantsDiv.innerHTML = `<section id="card" class="">
+    plantsDiv.innerHTML = `<section id="card" class="plant-card">
             <div class="card bg-base-100 h-[400px]  shadow-sm p-2">
               <figure>
                 <img class="img-fluid"
@@ -59,7 +59,7 @@ const showTotalPlants = (allPlants) => {
                   <div class="font-semibold"><span class="font-extrabold">৳</span>${plant.price}</div>
                 </div>
               </div>
-              <button class="bg-[#15803d] w-full mt-auto rounded-4xl  text-white py-3">
+              <button  class="bg-[#15803d] w-full mt-auto rounded-4xl  text-white py-3">
                 Add to Cart
               </button>
             </div>
@@ -140,8 +140,12 @@ const showPlant = (plants) => {
   });
 };
 
+const cart = [];
 plantsContainer.addEventListener("click", (e) => {
   if (e.target.innerText === "Add to Cart") {
+    const tree = e.target.closest(".plant-card");
+    console.log(tree);
+    const pN
   }
 });
 
